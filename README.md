@@ -49,6 +49,7 @@ LINGUAGENS:
   Python             [███████░░░]  70%
   C                  [███████░░░]  60%
   SQL                [███████░░░]  60%
+  TypeScript         [██████░░░░]  50%
 
 
 
@@ -59,6 +60,7 @@ FERRAMENTAS:
   n8n / Automate     [████████░░]  80%
   OpenCode           [████████░░]  80%
   Git / GitHub Pages [███████░░░]  70%
+  Clasp              [████░░░░░░]  40%
 ```
 
 ---
